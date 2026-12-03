@@ -81,18 +81,70 @@
   window.addEventListener('scroll', onScroll, { passive: true });
 })();
 
-/* ---------- 3. スマホ用メニュー ---------- */
+/* ---------- 3. スマホ用メニュー ----------
+   メニューを開いている間は、背後のページがスクロールしないように固定します。
+   （固定しないと、メニューが浮いたまま後ろの内容だけが動いてしまいます）
+*/
 (function () {
   const btn = document.getElementById('menuBtn');
   const nav = document.getElementById('nav');
-  const setOpen = open => {
+  const body = document.body;
+  let savedY = 0;   // メニューを開いたときのスクロール位置
+
+  function lock() {
+    if (body.classList.contains('nav-open')) return;
+    savedY = window.scrollY || window.pageYOffset || 0;
+    body.style.top = '-' + savedY + 'px';
+    body.classList.add('nav-open');
+  }
+  // restore=true のときだけ、元のスクロール位置に戻します。
+  // メニュー内のリンクを押したときは、そのままページ内移動させたいので戻しません。
+  function unlock(restore) {
+    if (!body.classList.contains('nav-open')) return;
+    body.classList.remove('nav-open');
+    body.style.top = '';
+    if (restore) {
+      // このサイトは「なめらかスクロール」を使っているので、そのままだと
+      // 閉じたときに元の位置までスルスル戻ってしまいます。ここだけ一瞬で戻します。
+      const html = document.documentElement;
+      const prev = html.style.scrollBehavior;
+      html.style.scrollBehavior = 'auto';
+      window.scrollTo(0, savedY);
+      html.style.scrollBehavior = prev;
+    }
+  }
+
+  function setOpen(open, restore) {
     btn.setAttribute('aria-expanded', open);
     btn.setAttribute('aria-label', open ? 'メニューを閉じる' : 'メニューを開く');
     nav.classList.toggle('is-open', open);
-  };
+    open ? lock() : unlock(restore !== false);
+  }
+
   btn.addEventListener('click', () => setOpen(btn.getAttribute('aria-expanded') !== 'true'));
-  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+
+  nav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      const href = a.getAttribute('href') || '';
+      if (href.startsWith('#')) {
+        // 同じページ内へのリンク。位置を戻さずに閉じて、飛び先へ自分でスクロールします
+        const target = document.querySelector(href);
+        setOpen(false, false);
+        if (target) {
+          requestAnimationFrame(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+        }
+      } else {
+        setOpen(false, false);   // 別ページへ移動するので位置は戻しません
+      }
+    });
+  });
+
   document.addEventListener('keydown', e => { if (e.key === 'Escape') setOpen(false); });
+
+  // 画面を横向きにするなどして幅が広がったら、開いたままにせず閉じます
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 820) setOpen(false);
+  });
 })();
 
 /* ---------- 5. メニュー：今見ている場所に下線を出す ---------- */
@@ -126,6 +178,9 @@
 
   function onScroll() {
     if (Date.now() < lockUntil) return;
+    // メニューを開いている間はページを固定しているので、現在地の判定を止めます
+    // （止めないと、いま見ていた場所ではなく「ホーム」に下線が移ってしまいます）
+    if (document.body.classList.contains('nav-open')) return;
     const line = window.innerHeight * 0.35; // 画面の上から35%の位置を基準にする
     let best = items[0], bestTop = -Infinity;
     items.forEach(i => {
