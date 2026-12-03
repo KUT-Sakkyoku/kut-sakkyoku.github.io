@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<!--
+  ============================================================================
+  高知工科大学 作曲同好会 公式サイト
+  ----------------------------------------------------------------------------
+  ■ 編集するまえに、同じフォルダの README.md（編集マニュアル）を読んでください。
+  ■ 編集していい場所には「▼ ここから編集できます」と書いてあります。
+     その印がない場所は、見た目が崩れるので触らないでください。
+  ■ 各編集エリアには【コピー用のひな形】があります。それを複製して使ってください。
+  ■ この < ! - - から - - > までの灰色の文字は「コメント」といって、
+     画面には表示されません。説明のために書いてあります。消さないでください。
+  ============================================================================
+-->
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高知工科大学 作曲同好会 公式サイト</title>
+<meta name="description" content="高知工科大学 作曲同好会の公式ホームページです。パソコンで作曲をするサークルで、作曲班とアート班（ジャケット・MV制作）に分かれて活動しています。初心者歓迎。">
+<link rel="canonical" href="https://kut-sakkyoku.github.io/">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="高知工科大学 作曲同好会">
+<meta property="og:description" content="自分の思いを曲・絵にのせて。パソコンで作曲するサークルです。">
+<meta property="og:url" content="https://kut-sakkyoku.github.io/">
+<meta property="og:image" content="https://kut-sakkyoku.github.io/assets/icon.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "高知工科大学 作曲同好会",
+  "alternateName": "KUT作曲同好会",
+  "url": "https://kut-sakkyoku.github.io/",
+  "logo": "https://kut-sakkyoku.github.io/assets/icon.png",
+  "foundingDate": "2011",
+  "description": "パソコンを使って作曲をする高知工科大学のサークル"
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">メインコンテンツへ移動</a>
+
+<!-- ===== ヘッダー ===== -->
+<header class="header" id="header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark"><img src="assets/logo.png" alt="" width="40" height="40"></span>
+      <span class="brand-name"><small>高知工科大学</small>作曲同好会</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="メインメニュー">
+      <a href="#top" class="is-active" aria-current="true">ホーム</a>
+      <a href="#composition">作曲班</a>
+      <a href="#art">アート班</a>
+      <a href="music.html">楽曲・アルバム</a>
+      <!-- <a href="#records">活動記録</a> 活動記録を復活させたらこの行のコメント記号を外す -->
+      <a href="#members">メンバー紹介</a>
+      <span class="nav-indicator" aria-hidden="true"></span>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===== トップ（動く波の背景） ===== -->
+  <section class="hero" id="top">
+    <canvas class="hero-bg" id="waves" aria-hidden="true"></canvas>
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <p class="hero-en">Kochi University of Technology<br>Composition Club</p>
+        <h1 class="hero-catch">自分の思いを、<br>アイデアにのせて。</h1>
+        <p class="hero-sub">パソコンで曲をつくり、絵と映像で届ける。<br>高知工科大学 作曲同好会です。</p>
+        <div class="hero-btns">
+          <a class="btn btn-white" href="#join">入会案内</a>
+          <a class="btn btn-line" href="#composition">活動を見る</a>
+        </div>
+      </div>
+      <div class="hero-logo">
+        <img src="assets/logo.png" alt="作曲同好会ロゴ（ヘッドホンとKUT・作同の文字）" width="400" height="400">
+      </div>
+    </div>
+    <svg class="hero-edge" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z"/></svg>
+  </section>
+
+  <!-- ===== メイン情報（お知らせ） ===== -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <h2 class="title"><span>NEWS</span>お知らせ</h2>
+
+      <!-- ▼▼▼ ここから編集できます：お知らせ ▼▼▼ ================================
+           新しいお知らせは、いちばん上（<ul class="news"> のすぐ下）に足します。
+           古くなったお知らせは、その <li> の行を1行まるごと消してください。
+           5件くらいまでにしておくと読みやすいです。
+
+           【コピー用のひな形】↓この1行をコピーして貼り、3か所を書き換えます
+           <li><time datetime="2026-12-01">2026.12.01</time><span class="badge">お知らせ</span><p>ここに本文を書きます。</p></li>
+
+           ① datetime="2026-12-01" … ハイフン区切り。画面には出ませんが、検索エンジンが読みます
+           ② >2026.12.01<          … 画面に表示される日付。点（.）区切り
+           ③ <p>〜</p>              … 本文
+
+           ラベル（色）は class を書き換えて選びます
+             class="badge"            → お知らせ（水色）
+             class="badge badge-event" → イベント（ピンク）
+             class="badge badge-join"  → 募集（黄色）
+           ======================================================================= -->
+      <ul class="news">
+        <li><time datetime="2026-12-03">2026.12.03</time><span class="badge">お知らせ</span><p>公式ホームページを公開しました。</p></li>
+        <li><time datetime="2026-12-03">2026.12.03</time><span class="badge badge-join">募集</span><p>部員を募集しています。見学はいつでも歓迎です。お気軽にご連絡ください。</p></li>
+      </ul>
+      <!-- ▲▲▲ お知らせの編集はここまで ▲▲▲ -->
+    </div>
+  </section>
+
+  <!-- ===== 班紹介の導入 ===== -->
+  <section class="teams-intro">
+    <div class="wrap">
+      <h2 class="title"><span>TEAMS</span>2つの班で活動しています</h2>
+      <p class="lead">作曲活動を主軸に、曲をより映えさせるための美術班（アート班）も活動しています。</p>
+    </div>
+  </section>
+
+  <!-- ===== 作曲班（1つめの班） ===== -->
+  <section class="team-section section-tint" id="composition">
+    <div class="wrap">
+      <div class="team-layout">
+        <!-- 左側：見出し -->
+        <div class="team-side">
+          <span class="team-no">01</span>
+          <svg class="team-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+          <h2 class="team-title"><span>COMPOSITION</span>作曲班</h2>
+          <dl class="team-meta">
+            <dt>活動日</dt><dd>毎週金曜日 18:30〜</dd>
+            <dt>場所</dt><dd>部室棟11番</dd>
+          </dl>
+          <a class="btn btn-blue" href="music.html">楽曲を聴く</a>
+
+          <!-- ▼ 活動写真：差し替えるときは assets フォルダに画像を入れて src を書き換えます
+                  alt="" の中には、写真の内容を短く説明する文章を書いてください
+                  （目の見えない方が読み上げで聞く文章です）
+                  写真を消したいときは、この <figure> から </figure> までを削除します -->
+          <figure class="team-photo">
+            <img src="assets/photo-composition.jpg"
+                 alt="ヘッドホンをつけた部員が、DAWの画面を見ながらMIDIキーボードで作曲している様子"
+                 width="1200" height="675" loading="lazy">
+            <figcaption>部室での制作風景</figcaption>
+          </figure>
+        </div>
+
+        <!-- ▼▼▼ ここから編集できます：作曲班の本文 ▼▼▼ ========================
+             文章を1段落足すとき　　… <p>本文</p> を足します
+             小見出しを足すとき　　… <h3 class="team-sub">見出し</h3> を足します
+             「項目名＋説明」を足すとき… <dl class="team-list"> の中に
+                                        <dt>項目名</dt><dd>説明</dd> を足します
+             タグ（丸いラベル）を足すとき… <ul class="tags"> の中に <li>名前</li> を足します
+             ===================================================================== -->
+        <div class="team-body">
+          <p class="team-catch">パソコン1台で、頭の中の曲をかたちに。</p>
+          <p>DAWを使ってオリジナル曲を制作しています。制作は各自のパソコンで行うので、自分のペースで進められます。</p>
+          <p><strong>DAWは無料のもので始められます。</strong>初心者向けに、無料DAWの使い方や作曲講座を部内で開いているので、「何から手をつければいいか分からない」という状態からでも大丈夫です。ソフトを買う必要はありません。</p>
+          <p>ジャンルは自由です。ロック、ポップス、電子音楽など、それぞれが好きな音楽をつくっています。できた曲はお互いに聴き合い、感想を言い合いながら次の制作につなげています。</p>
+          <p>最近は部室に<strong>DJコントローラー</strong>を設置し、DJの練習もできるようになりました。</p>
+
+          <!-- 項目を増やしたいときは、この dl に dt と dd を足してください -->
+          <h3 class="team-sub">活動内容</h3>
+          <dl class="team-list">
+            <dt>楽曲制作</dt><dd>作曲・編曲・ミックスまで、1曲をとおして自分で仕上げます。各自のパソコンで制作します。</dd>
+            <dt>初心者講座</dt><dd>無料DAWソフトの使い方や、作曲の基礎を部内で教えています。</dd>
+            <dt>DJ練習</dt><dd>部室に設置したDJコントローラーで練習できます。</dd>
+            <dt>アルバム制作</dt><dd>学園祭などに向けて、部員の曲を集めたアルバムをつくります。</dd>
+            <dt>聴き合い会</dt><dd>制作中の曲を持ち寄って、感想や改善点を話し合います。</dd>
+          </dl>
+
+          <!-- ▼ 実際に教えている無料DAWの名前に書き換えてください（例：Cakewalk、Waveform Free、
+                  GarageBand、BandLab など）。機材も実物に合わせて増減させてください -->
+          <h3 class="team-sub">使うもの</h3>
+          <ul class="tags">
+            <li>無料のDAWソフト</li><li>DJコントローラー（部室）</li><li>MIDIキーボード</li><li>オーディオインターフェース</li>
+          </ul>
+          <p class="team-note">パソコンとヘッドホンがあれば始められます。</p>
+        </div>
+        <!-- ▲▲▲ 作曲班の本文はここまで ▲▲▲ -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== アート班（2つめの班） ===== -->
+  <section class="team-section team-art" id="art">
+    <div class="wrap">
+      <div class="team-layout">
+        <div class="team-side">
+          <span class="team-no">02</span>
+          <svg class="team-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.4A5.6 5.6 0 0 0 22 9.9C22 5.5 17.5 2 12 2Z"/><circle cx="7.5" cy="10.5" r="1.2"/><circle cx="12" cy="7" r="1.2"/><circle cx="16.5" cy="10.5" r="1.2"/></svg>
+          <h2 class="team-title"><span>ART</span>アート班</h2>
+          <dl class="team-meta">
+            <dt>活動日</dt><dd>毎週火曜日 18:30〜</dd>
+            <dt>場所</dt><dd>部室棟11番</dd>
+          </dl>
+          <a class="btn btn-blue" href="music.html#albums">ジャケットを見る</a>
+
+          <!-- ▼ アート班の活動写真を入れたいときは、下の4行の前後にある
+                  < !-- と -- > を消して「コメント」を解除し、
+                  画像を assets フォルダに入れて src を書き換えてください
+          <figure class="team-photo">
+            <img src="assets/photo-art.jpg" alt="写真の内容を短く説明する文章" width="1200" height="675" loading="lazy">
+            <figcaption>制作風景</figcaption>
+          </figure>
+          -->
+        </div>
+
+        <!-- ▼▼▼ ここから編集できます：アート班の本文 ▼▼▼（書き方は作曲班と同じ） -->
+        <div class="team-body">
+          <p class="team-catch">曲に、見える世界をあたえる。</p>
+          <p>曲をより映えさせるための美術班です。アルバムのジャケットイラストやMV（ミュージックビデオ）の制作を担当し、曲の世界観を絵と映像で表現します。</p>
+          <p>作曲班と相談しながら、曲のイメージをかたちにしていきます。絵を描くのが好きな人も、映像をさわってみたい人も歓迎です。</p>
+
+          <h3 class="team-sub">活動内容</h3>
+          <dl class="team-list">
+            <dt>ジャケット制作</dt><dd>アルバムや楽曲のイメージを1枚の絵にします。</dd>
+            <dt>MV制作</dt><dd>曲に合わせた映像をつくります。イラスト、アニメーション、実写など手法は自由です。</dd>
+            <dt>広報物の制作</dt><dd>頒布会やイベントのポスター、告知画像をつくります。</dd>
+          </dl>
+
+          <h3 class="team-sub">使えるソフト・機材</h3>
+          <ul class="tags">
+            <li>液晶タブレット</li><li>イラスト制作ソフト</li><li>動画編集ソフト</li>
+          </ul>
+        </div>
+        <!-- ▲▲▲ アート班の本文はここまで ▲▲▲ -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ===== 活動記録（いまは非表示にしています） =====
+       ------------------------------------------------------------
+       実際の活動記録が書けるようになったら、このセクションを戻します。
+
+       【戻し方】
+       1. 下の「< ! - -【ここから非表示】」の行を削除する
+       2. 「【ここまで非表示】- - >」の行を削除する
+       3. 中の【例】を実際の内容に書き換える
+       4. ページ上のメニュー（nav）にある
+          < ! -- <a href="#records">活動記録</a> -- > のコメント記号も外す
+          （index.html と music.html の両方）
+       ============================================================ -->
+  <!--【ここから非表示】
+  <section class="section" id="records">
+    <div class="wrap">
+      <h2 class="title"><span>RECORDS</span>活動記録</h2>
+      <ol class="timeline">
+        <li><time>2026.11</time><h3>できごとの名前</h3><p>内容の説明を1〜2文で。</p></li>
+        <li><time>2026.08</time><h3>できごとの名前</h3><p>内容の説明を1〜2文で。</p></li>
+      </ol>
+    </div>
+  </section>
+  【ここまで非表示】-->
+
+  <!-- ===== メンバー紹介 ===== -->
+  <section class="section section-tint" id="members">
+    <div class="wrap">
+      <h2 class="title"><span>MEMBERS</span>メンバー紹介</h2>
+      <p class="lead">部員数 21名。ここでは一部のメンバーを紹介します。</p>
+
+      <!-- ▼▼▼ ここから編集できます：代表・副代表 ▼▼▼ ==========================
+           代表と副代表は、金色のふちと役職ラベルが付いた特別な枠です。
+           代が替わったら、名前と中身を書き換えてください。
+
+           【コピー用のひな形】
+           <div class="member member-lead">
+             <span class="member-badge">役職名</span>
+             <div class="avatar" aria-hidden="true">♪</div>
+             <div class="member-body">
+               <h3>ペンネーム</h3>
+               <dl class="member-meta">
+                 <dt>学群</dt><dd>○○学群</dd>
+                 <dt>好きなアーティスト</dt><dd>アーティスト名</dd>
+                 <dt>ひとこと</dt><dd>自由にどうぞ</dd>
+               </dl>
+             </div>
+           </div>
+
+           ・<dt>〜</dt><dd>〜</dd> のペアを足せば、項目を増やせます
+             （例：<dt>担当</dt><dd>作曲班</dd>）
+           ・不要な項目は、その <dt> と <dd> のペアを消せば消えます
+           ・アート班の人は <div class="avatar"> を <div class="avatar avatar-art"> に
+
+           【学年は載せないでください】
+           学群と学年をセットで書くと、21名の部では一人に絞り込めてしまい、
+           ペンネームにしている意味がなくなります。
+           また、学年は毎年全員分の書き換えが必要になり、放置されがちです。
+           ======================================================================= -->
+      <div class="members-lead">
+
+        <div class="member member-lead">
+          <span class="member-badge">代表</span>
+          <div class="avatar" aria-hidden="true">♪</div>
+          <div class="member-body">
+            <h3>けんちゃん</h3>
+            <dl class="member-meta">
+              <dt>担当</dt><dd>作曲班</dd>
+              <dt>学群</dt><dd>情報学群</dd>
+              <dt>好きなアーティスト</dt><dd>ずっと真夜中でいいのに。／Chevon</dd>
+              <dt>ひとこと</dt><dd>DJ、BeatBox、ギターいろいろ練習中</dd>
+            </dl>
+          </div>
+        </div>
+
+        <div class="member member-lead">
+          <span class="member-badge">副代表</span>
+          <div class="avatar" aria-hidden="true">♪</div>
+          <div class="member-body">
+            <h3>あかり</h3>
+            <dl class="member-meta">
+              <dt>担当</dt><dd>アート班</dd>
+              <dt>学群</dt><dd>情報学群</dd>
+              <dt>好きなアニメ</dt><dd>なんでも</dd>
+              <dt>ひとこと</dt><dd>絵を描くスピードを上げたい</dd>
+            </dl>
+          </div>
+        </div>
+
+      </div>
+      <!-- ▲▲▲ 代表・副代表の編集はここまで ▲▲▲ -->
+
+      <!-- ▼▼▼ ここから編集できます：部員 ▼▼▼ ==================================
+           1人につき <div class="member">〜</div> の1かたまりです。
+           卒業した人は、そのかたまりをまるごと消してください。
+           何人でも足せます（画面の幅に合わせて自動で折り返します）。
+
+           【コピー用のひな形：作曲班】
+           <div class="member">
+             <div class="avatar" aria-hidden="true">♪</div>
+             <h3>ペンネーム</h3>
+             <p class="role">作曲班</p>
+             <dl class="member-meta">
+               <dt>学群</dt><dd>○○学群</dd>
+               <dt>好きなアーティスト</dt><dd>答え</dd>
+               <dt>ひとこと</dt><dd>自由にどうぞ</dd>
+             </dl>
+           </div>
+
+           【コピー用のひな形：アート班】
+           上と同じで、1行目を <div class="member member-art"> に、
+           丸の中の記号を ✎ に変えるだけです（カードがピンクになります）。
+
+           ・<dt>好きな○○</dt> の「○○」は人によって変えてOKです
+             （好きなアーティスト／絵師／絵柄／アニメ／ゲーム／動物／芸人 など）
+           ・項目を減らしたいときは、その <dt> と <dd> のペアを消します
+           ・丸の中の記号（♪ や ✎）は好きな1文字に変えられます（例：★ ♫ ✿）
+           ・本名ではなくペンネームにしてください（公開サイトなので誰でも見られます）
+           ・学年は載せないでください（理由は上の代表・副代表の欄に書いてあります）
+           ・人数が変わったら、上の「部員数 21名」と、入会案内の表も直してください
+           ======================================================================= -->
+      <div class="members">
+
+        <!-- ===== 作曲班 ===== -->
+        <div class="member">
+          <div class="avatar" aria-hidden="true">♪</div>
+          <h3>筒浦うら</h3>
+          <p class="role">作曲班</p>
+          <dl class="member-meta">
+            <dt>学群</dt><dd>情報学群</dd>
+            <dt>好きな曲</dt><dd>animus</dd>
+            <dt>ひとこと</dt><dd>カラメルを作りたい</dd>
+          </dl>
+        </div>
+
+        <div class="member">
+          <div class="avatar" aria-hidden="true">♪</div>
+          <h3>Healthy Blue Water</h3>
+          <p class="role">作曲班</p>
+          <dl class="member-meta">
+            <dt>学群</dt><dd>システム工学群</dd>
+            <dt>好きなアーティスト</dt><dd>サカナクション、くるり</dd>
+            <dt>ひとこと</dt><dd>気ままに作曲しています</dd>
+          </dl>
+        </div>
+
+        <div class="member">
+          <div class="avatar" aria-hidden="true">♪</div>
+          <h3>octet</h3>
+          <p class="role">作曲班</p>
+          <dl class="member-meta">
+            <dt>学群</dt><dd>理工学群</dd>
+            <dt>好きなアーティスト</dt><dd>宇多田ヒカル</dd>
+            <dt>好きなゲーム</dt><dd>モンハン</dd>
+            <dt>ひとこと</dt><dd>継続は力なり</dd>
+          </dl>
+        </div>
+
+        <div class="member">
+          <div class="avatar" aria-hidden="true">♪</div>
+          <h3>すぐねる</h3>
+          <p class="role">作曲班</p>
+          <dl class="member-meta">
+            <dt>学群</dt><dd>データ＆イノベーション学群</dd>
+            <dt>好きな曲ジャンル</dt><dd>ボカロ全般</dd>
+            <dt>ひとこと</dt><dd>音楽はまだ勉強中です。</dd>
+          </dl>
+        </div>
+
+        <div class="member">
+          <div class="avatar" aria-hidden="true">♪</div>
+          <h3>Haku</h3>
+          <p class="role">作曲班</p>
+          <dl class="member-meta">
+            <dt>学群</dt><dd>情報学群</dd>
+            <dt>好きなジャンル</dt><dd>Artcore、Hardcore</dd>
+            <dt>ひとこと</dt><dd>強い音は正義</dd>
+          </dl>
+        </div>
+
+        <div class="member">
+          <div class="avatar" aria-hidden="true">♪</div>
+          <h3>イロボル</h3>
+          <p class="role">作曲班</p>
+          <dl class="member-meta">
+            <dt>学群</dt><dd>理工学群</dd>
+            <dt>好きなアーティスト</dt><dd>ずっと真夜中でいいのに。、電ǂ鯨、ヰ世界情緒、高城みよ（敬称略）</dd>
+            <dt>ひとこと</dt><dd>正式名称は「色々ボルボックス」。とてつもなく遅筆、のんびりやってます。皆、シチュボをすこれ。</dd>
+          </dl>
+        </div>
+
+        <!-- ===== アート班 ===== -->
+        <div class="member member-art">
+          <div class="avatar" aria-hidden="true">✎</div>
+          <h3>ドス大食いカツオ</h3>
+          <p class="role">アート班</p>
+          <dl class="member-meta">
+            <dt>学群</dt><dd>情報学群</dd>
+            <dt>好きなアーティスト</dt><dd>いよわ、米津玄師</dd>
+            <dt>ひとこと</dt><dd>ゆるくやっていきます</dd>
+          </dl>
+        </div>
+
+        <div class="member member-art">
+          <div class="avatar" aria-hidden="true">✎</div>
+          <h3>ゆら</h3>
+          <p class="role">アート班</p>
+          <dl class="member-meta">
+            <dt>学群</dt><dd>情報学群</dd>
+            <dt>好きな絵柄</dt><dd>かっこいいのと可愛いの</dd>
+            <dt>ひとこと</dt><dd>絵を動かして動画を作ったりもしてます。</dd>
+          </dl>
+        </div>
+
+        <div class="member member-art">
+          <div class="avatar" aria-hidden="true">✎</div>
+          <h3>茶太郎丸</h3>
+          <p class="role">アート班</p>
+          <dl class="member-meta">
+            <dt>学群</dt><dd>情報学群</dd>
+            <dt>好きな絵師</dt><dd>喜久田ゆい</dd>
+            <dt>ひとこと</dt><dd>やりたいことがありすぎる</dd>
+          </dl>
+        </div>
+
+        <div class="member member-art">
+          <div class="avatar" aria-hidden="true">✎</div>
+          <h3>チョウザメ</h3>
+          <p class="role">アート班</p>
+          <dl class="member-meta">
+            <dt>学群</dt><dd>システム工学群</dd>
+            <dt>好きなアーティスト</dt><dd>ずっと真夜中でいいのに。</dd>
+            <dt>ひとこと</dt><dd>人生、楽しんだもん勝ち</dd>
+          </dl>
+        </div>
+
+        <div class="member member-art">
+          <div class="avatar" aria-hidden="true">✎</div>
+          <h3>卵鞘</h3>
+          <p class="role">アート班</p>
+          <dl class="member-meta">
+            <dt>学群</dt><dd>情報学群</dd>
+            <dt>好きな動物</dt><dd>羊、ヤギ</dd>
+            <dt>ひとこと</dt><dd>楽しく頑張ります</dd>
+          </dl>
+        </div>
+
+        <div class="member member-art">
+          <div class="avatar" aria-hidden="true">✎</div>
+          <h3>surpass</h3>
+          <p class="role">アート班</p>
+          <dl class="member-meta">
+            <dt>学群</dt><dd>システム工学群</dd>
+            <dt>好きな芸人</dt><dd>ズズ</dd>
+            <dt>ひとこと</dt><dd>ラビットパラダイスが好き</dd>
+          </dl>
+        </div>
+
+        <div class="member member-art">
+          <div class="avatar" aria-hidden="true">✎</div>
+          <h3>あき</h3>
+          <p class="role">アート班</p>
+          <dl class="member-meta">
+            <dt>学群</dt><dd>情報学群</dd>
+            <dt>好きなゲーム</dt><dd>カービィ、ゼンゼロ</dd>
+            <dt>ひとこと</dt><dd>まだまだ発展途上</dd>
+          </dl>
+        </div>
+
+        <div class="member member-art">
+          <div class="avatar" aria-hidden="true">✎</div>
+          <h3>haru</h3>
+          <p class="role">アート班</p>
+          <dl class="member-meta">
+            <dt>学群</dt><dd>システム工学群（建設系）</dd>
+            <dt>好きな絵師</dt><dd>TSUMOIさん</dd>
+            <dt>ひとこと</dt><dd>月1回ペースの参加ですが、イラストを見せあったり教えあったりしています。</dd>
+          </dl>
+        </div>
+
+      </div>
+      <!-- ▲▲▲ 部員の編集はここまで ▲▲▲ -->
+    </div>
+  </section>
+
+  <!-- ===== 団体概要・入会案内 ===== -->
+  <section class="section" id="join">
+    <div class="wrap">
+      <h2 class="title"><span>JOIN US</span>入会案内</h2>
+      <div class="join">
+        <div class="join-text">
+          <p>音楽に詳しくなくても、興味さえあれば楽しめます。<br>みなさんも一緒に作品づくりしませんか？</p>
+          <p>見学はいつでも歓迎です。活動日に部室棟11番へお越しいただくか、下のフォームからお気軽にご連絡ください。</p>
+
+          <!-- ▼▼▼ ここから編集できます：部員の声 ▼▼▼
+               部員からもらったコメントを載せる欄です。
+               本人の許可を取ったうえで、そのままの言葉で載せてください。
+               増やすときは <blockquote> から </blockquote> までをコピーします。 -->
+          <blockquote class="voice">
+            <p>私は行事ごとや月に一度ペースでしか顔を出しませんが、イラストを見せあったり教えあったりしています。自分のペースで参加できる、共通の趣味を持ったコミュニティの場を求めている人にピッタリなサークルです！</p>
+            <footer>haru さん（アート班）</footer>
+          </blockquote>
+          <!-- ▲▲▲ 部員の声はここまで ▲▲▲ -->
+        </div>
+        <!-- ▼▼▼ ここから編集できます：団体概要の表 ▼▼▼ ========================
+             1行が <tr>〜</tr> です。th が左の項目名、td が右の内容です。
+             部員数や活動日が変わったら、td の中だけを書き換えてください。
+
+             【コピー用のひな形】行を足したいとき
+             <tr><th scope="row">項目名</th><td>内容</td></tr>
+             ===================================================================== -->
+        <div class="table-scroll">
+          <table class="info">
+            <caption>団体概要</caption>
+            <tr><th scope="row">設立</th><td>2011年</td></tr>
+            <tr><th scope="row">部員数</th><td>21名</td></tr>
+            <tr><th scope="row">活動場所</th><td>部室棟11番</td></tr>
+            <tr><th scope="row">活動日</th><td>作曲班：毎週金曜日 18:30〜<br>アート班：毎週火曜日 18:30〜</td></tr>
+            <tr><th scope="row">部費</th><td>2,000円／年</td></tr>
+            <tr><th scope="row">モットー</th><td>自分の思いを曲・絵にのせて</td></tr>
+          </table>
+        </div>
+        <!-- ▲▲▲ 団体概要の編集はここまで ▲▲▲ -->
+      </div>
+
+      <!-- ===== お問い合わせフォーム ===== -->
+      <div class="contact" id="contact">
+        <div class="contact-head">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="m4 7 8 6 8-6"/></svg>
+          <div>
+            <h3>見学・入会・質問フォーム</h3>
+            <p>見学の申し込み、入会のご希望、ちょっとした質問まで、このフォームからどうぞ。<br>Googleフォームが開きます。回答は1分ほどで終わります。</p>
+          </div>
+        </div>
+        <ul class="contact-points">
+          <li>見学したい</li>
+          <li>入会したい</li>
+          <li>まずは話を聞きたい・相談したい</li>
+        </ul>
+        <a class="btn btn-blue btn-lg"
+           href="https://docs.google.com/forms/d/e/1FAIpQLSdT4tgHDGcjIiHCKUYXfuGQ_Y4KthAw94_NQoHvB9N-PBrh1A/viewform"
+           target="_blank" rel="noopener">
+          フォームを開く
+          <svg class="ico-ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>
+        </a>
+        <p class="contact-note">※ 別のタブでGoogleフォームが開きます。送信にGoogleアカウントは必要ありません。<br>
+        ※ ご記入いただいたお名前・メールアドレスは、ご連絡のためだけに使用します。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <img src="assets/logo.png" alt="" width="56" height="56">
+      <p>高知工科大学 作曲同好会<br><small>香美キャンパス 部室棟11番</small></p>
+    </div>
+    <!-- ▼ リンクを足すときは <li><a href="URL" target="_blank" rel="noopener">表示する文字</a></li> -->
+    <ul class="footer-links">
+      <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdT4tgHDGcjIiHCKUYXfuGQ_Y4KthAw94_NQoHvB9N-PBrh1A/viewform" target="_blank" rel="noopener">見学・入会・質問フォーム</a></li>
+      <!-- Xのアカウントが決まったら、下の行の YOUR-ACCOUNT を書き換えてコメント記号を外す
+      <li><a href="https://x.com/YOUR-ACCOUNT" target="_blank" rel="noopener">X（旧Twitter）</a></li>
+      -->
+      <li><a href="https://www.kochi-tech.ac.jp/" target="_blank" rel="noopener">高知工科大学</a></li>
+    </ul>
+    <p class="copy">© Kochi University of Technology Composition Club</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

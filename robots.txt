@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kut-sakkyoku.github.io/sitemap.xml
