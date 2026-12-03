@@ -285,6 +285,14 @@ body.nav-open .brand{color:var(--navy)}
 .track-info small{color:var(--muted);font-size:.85rem}
 .track-tags{display:flex;gap:6px;flex-wrap:wrap}
 .track-tags i{font-style:normal;font-size:.75rem;padding:3px 11px;border-radius:999px;background:var(--sky-pale);color:var(--sky);font-weight:700}
+/* 試聴を用意していない曲（再生ボタンの代わりに曲番号を出す） */
+.track.is-noaudio{background:var(--sky-pale);border-style:dashed}
+.track-noplay{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
+  background:#fff;color:var(--sky);font-weight:900;border:1px solid var(--line)}
+.track-tags i.is-muted{background:transparent;color:var(--muted);font-weight:400;padding-left:0}
+.album-note{margin-bottom:14px;font-size:.88rem;color:var(--muted)}
+.album-note a{color:var(--sky);font-weight:700}
+
 .track-link{color:var(--sky);font-weight:700;font-size:.85rem;text-decoration:none;white-space:nowrap}
 .track-link:hover{text-decoration:underline}
 
@@ -297,7 +305,12 @@ body.nav-open .brand{color:var(--navy)}
 .albums{display:grid;gap:28px;margin-top:32px}
 .album{display:grid;grid-template-columns:260px 1fr;gap:32px;background:#fff;border:1px solid var(--line);
   border-radius:var(--radius);padding:32px}
-.album-cover{width:100%;aspect-ratio:1;border-radius:12px;object-fit:cover;box-shadow:0 8px 24px rgba(11,58,92,.18)}
+.album-arts{display:grid;gap:14px}
+.album-cover,.album-back{width:100%;aspect-ratio:1;border-radius:12px;object-fit:cover;
+  box-shadow:0 8px 24px rgba(11,58,92,.18)}
+/* 裏ジャケットは控えめに。マウスを乗せるとはっきり見えます */
+.album-back{opacity:.82;transition:opacity .25s,transform .25s}
+.album-back:hover{opacity:1;transform:scale(1.02)}
 .album-cover-empty{display:grid;place-items:center;font-size:3.6rem;color:#fff;
   background:linear-gradient(135deg,var(--sky-light),var(--sky))}
 .album-year{color:var(--sky);font-weight:700;font-size:.9rem}
@@ -306,7 +319,8 @@ body.nav-open .brand{color:var(--navy)}
 /* 頒布情報（いつ・どこで・いくらで買えるか） */
 .album-sale{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;padding:8px 18px;
   border-radius:999px;background:var(--sky-pale);color:var(--navy);font-size:.88rem}
-.album-sale b{background:var(--sky);color:#fff;font-size:.75rem;padding:2px 10px;border-radius:999px}
+.album-sale b{background:var(--sky);color:#fff;font-size:.75rem;padding:2px 10px;border-radius:999px;white-space:nowrap}
+.album-sale a{color:var(--sky);font-weight:700}
 
 .songs{list-style:none;counter-reset:none}
 .songs li{display:grid;grid-template-columns:auto 2em 1fr auto;align-items:center;gap:12px;
@@ -412,7 +426,8 @@ body.player-open{padding-bottom:96px}
   .track-tags,.track-link{grid-column:2/-1;margin-left:64px}
   .track-link{margin-top:-4px}
   .album{grid-template-columns:1fr;gap:22px;padding:22px}
-  .album-cover{max-width:240px}
+  .album-arts{grid-template-columns:1fr 1fr;gap:12px}
+  .album-cover,.album-back{max-width:none}
   .songs li{grid-template-columns:auto 1.6em 1fr;gap:10px}
   .songs .song-by{grid-column:2/-1;margin-left:0}
   .songs li:not([data-src]){padding-left:42px;grid-template-columns:1.6em 1fr}

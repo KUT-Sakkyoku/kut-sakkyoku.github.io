@@ -61,7 +61,7 @@
     <div class="wrap">
       <p class="hero-en">MUSIC &amp; ALBUMS</p>
       <h1>楽曲・アルバム</h1>
-      <p class="hero-sub">部員が制作したオリジナル楽曲を、このページでそのまま試聴できるようにしていきます。</p>
+      <p class="hero-sub">部員が制作したオリジナル楽曲です。再生ボタンを押すと、このページのまま試聴できます。</p>
     </div>
     <svg class="hero-edge" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z"/></svg>
   </section>
@@ -70,10 +70,8 @@
   <section class="section" id="tracks">
     <div class="wrap">
       <h2 class="title"><span>TRACKS</span>楽曲一覧</h2>
-      <!-- ▼ 曲を載せたら、下の説明文のコメント記号（< ! - - と - - >）を外してください
       <p class="lead">曲名の左にある ▶ を押すと試聴できます。画面の下に再生バーが出ます。<br>
-      <small>※ ここで聴けるのは試聴版です。フル尺はアルバムに収録しています。</small></p>
-      -->
+      <small>※ ここで聴けるのは約20秒の試聴版です。フル尺はアルバムに収録しています。</small></p>
 
       <!-- ▼▼▼ ここから編集できます：楽曲一覧 ▼▼▼ ==============================
            1曲につき <li class="track">〜</li> の1かたまりです。
@@ -100,15 +98,104 @@
            ■ <span class="track-tags">   … ジャンルやBPMなどのラベル。不要なら行ごと削除
            ■ <a class="track-link">      … 外部リンク。不要なら行ごと削除
            ======================================================================= -->
-      <!--【ここから：曲を追加したら、この行と下の「ここまで」の行を消してください】-->
       <ul class="tracks">
-        <!-- ひな形をここに貼り付けます -->
+        <li class="track"
+            data-src="music/01-001.mp3"
+            data-title="#001"
+            data-artist="atrium">
+          <button class="track-play" type="button" aria-label="#001 を再生"></button>
+          <img class="track-art" src="assets/art-01-001.jpg" alt="「#001」のジャケット" width="360" height="360" loading="lazy">
+          <span class="track-info"><strong>#001</strong><small>atrium</small></span>
+          <span class="track-tags"><i>試聴 約20秒</i></span>
+        </li>
+        <li class="track"
+            data-src="music/02-noushi.mp3"
+            data-title="脳死"
+            data-artist="脳死">
+          <button class="track-play" type="button" aria-label="脳死 を再生"></button>
+          <img class="track-art" src="assets/art-02-noushi.jpg" alt="「脳死」のジャケット" width="360" height="360" loading="lazy">
+          <span class="track-info"><strong>脳死</strong><small>脳死</small></span>
+          <span class="track-tags"><i>試聴 約20秒</i></span>
+        </li>
+        <li class="track"
+            data-src="music/03-biso.mp3"
+            data-title="美祖"
+            data-artist="けんP">
+          <button class="track-play" type="button" aria-label="美祖 を再生"></button>
+          <img class="track-art" src="assets/art-03-biso.jpg" alt="「美祖」のジャケット" width="360" height="360" loading="lazy">
+          <span class="track-info"><strong>美祖</strong><small>けんP</small></span>
+          <span class="track-tags"><i>試聴 約20秒</i></span>
+        </li>
+        <li class="track"
+            data-src="music/04-404.mp3"
+            data-title="404"
+            data-artist="K.Kentaro">
+          <button class="track-play" type="button" aria-label="404 を再生"></button>
+          <img class="track-art" src="assets/art-04-404.jpg" alt="「404」のジャケット" width="360" height="360" loading="lazy">
+          <span class="track-info"><strong>404</strong><small>K.Kentaro</small></span>
+          <span class="track-tags"><i>試聴 約20秒</i></span>
+        </li>
+        <li class="track"
+            data-src="music/05-shichitenhyakki.mp3"
+            data-title="七転百起!!"
+            data-artist="けんP（feat. 月音）">
+          <button class="track-play" type="button" aria-label="七転百起!! を再生"></button>
+          <img class="track-art" src="assets/art-05-shichitenhyakki.jpg" alt="「七転百起!!」のジャケット" width="360" height="360" loading="lazy">
+          <span class="track-info"><strong>七転百起!!</strong><small>けんP（feat. 月音）</small></span>
+          <span class="track-tags"><i>試聴 約20秒</i></span>
+        </li>
+        <li class="track"
+            data-src="music/06-zanei.mp3"
+            data-title="残影"
+            data-artist="けんP（feat. 月音）">
+          <button class="track-play" type="button" aria-label="残影 を再生"></button>
+          <img class="track-art" src="assets/art-06-zanei.jpg" alt="「残影」のジャケット" width="360" height="360" loading="lazy">
+          <span class="track-info"><strong>残影</strong><small>けんP（feat. 月音）</small></span>
+          <span class="track-tags"><i>試聴 約20秒</i></span>
+        </li>
+        <li class="track is-noaudio">
+          <span class="track-noplay" aria-hidden="true">7</span>
+          <img class="track-art" src="assets/art-07-amanojaku.jpg" alt="「天ノ弱 弦楽四重奏アレンジ」のジャケット" width="360" height="360" loading="lazy">
+          <span class="track-info"><strong>天ノ弱 弦楽四重奏アレンジ</strong><small>164／arranged by K.Kentaro</small></span>
+          <span class="track-tags"><i class="is-muted">原曲の権利の都合により、試聴はご用意していません</i></span>
+        </li>
+        <li class="track"
+            data-src="music/08-sort-of.mp3"
+            data-title="Sort of"
+            data-artist="岡晃生">
+          <button class="track-play" type="button" aria-label="Sort of を再生"></button>
+          <img class="track-art" src="assets/art-08-sort-of.jpg" alt="「Sort of」のジャケット" width="360" height="360" loading="lazy">
+          <span class="track-info"><strong>Sort of</strong><small>岡晃生</small></span>
+          <span class="track-tags"><i>試聴 約20秒</i></span>
+        </li>
+        <li class="track"
+            data-src="music/09-kagura-no-hana.mp3"
+            data-title="神楽ノ華"
+            data-artist="octet">
+          <button class="track-play" type="button" aria-label="神楽ノ華 を再生"></button>
+          <img class="track-art" src="assets/art-09-kagura-no-hana.jpg" alt="「神楽ノ華」のジャケット" width="360" height="360" loading="lazy">
+          <span class="track-info"><strong>神楽ノ華</strong><small>octet</small></span>
+          <span class="track-tags"><i>試聴 約20秒</i></span>
+        </li>
+        <li class="track"
+            data-src="music/10-sentou-shisaku.mp3"
+            data-title="戦闘！試作一号"
+            data-artist="小埜凌太郎">
+          <button class="track-play" type="button" aria-label="戦闘！試作一号 を再生"></button>
+          <img class="track-art" src="assets/art-10-sentou-shisaku.jpg" alt="「戦闘！試作一号」のジャケット" width="360" height="360" loading="lazy">
+          <span class="track-info"><strong>戦闘！試作一号</strong><small>小埜凌太郎</small></span>
+          <span class="track-tags"><i>試聴 約20秒</i></span>
+        </li>
+        <li class="track"
+            data-src="music/11-destruction.mp3"
+            data-title="DESTRUCTION"
+            data-artist="HAKU">
+          <button class="track-play" type="button" aria-label="DESTRUCTION を再生"></button>
+          <img class="track-art" src="assets/art-11-destruction.jpg" alt="「DESTRUCTION」のジャケット" width="360" height="360" loading="lazy">
+          <span class="track-info"><strong>DESTRUCTION</strong><small>HAKU</small></span>
+          <span class="track-tags"><i>試聴 約20秒</i></span>
+        </li>
       </ul>
-      <p class="coming">
-        <strong>楽曲を準備中です</strong>
-        現在、試聴できる音源を用意しています。公開までもうしばらくお待ちください。
-      </p>
-      <!--【ここまで】-->
       <!-- ▲▲▲ 楽曲一覧の編集はここまで ▲▲▲ -->
     </div>
   </section>
@@ -140,15 +227,44 @@
              </li>
              mp3がまだない曲は data-src ごと書かず、<button> の行も消してください
            ======================================================================= -->
-      <!--【ここから：アルバムを追加したら、この行と下の「ここまで」の行を消してください】-->
       <div class="albums">
-        <!-- ひな形をここに貼り付けます -->
+
+        <article class="album">
+          <div class="album-arts">
+            <img class="album-cover" src="assets/album-challenger.jpg"
+                 alt="アルバム「Challenger」のジャケット。ヘッドホンに囲まれた KUT作同 のロゴと、金と紺で描かれた雲・山・鳥"
+                 width="900" height="900" loading="lazy">
+            <!-- 裏ジャケットが不要なら、この <img> の行を消してください -->
+            <img class="album-back" src="assets/album-challenger-back.jpg"
+                 alt="アルバム「Challenger」の裏ジャケット。全11曲の収録曲一覧"
+                 width="900" height="900" loading="lazy">
+          </div>
+          <div class="album-detail">
+            <p class="album-year">2026</p>
+            <h3>Challenger</h3>
+            <p class="album-desc">2026年度の学園祭に向けて制作したアルバムです。作曲班の部員が持ち寄った全11曲を収録しました。ジャケットと各曲のイラストはアート班が担当しています。</p>
+            <p class="album-sale"><b>頒布について</b>　学園祭での頒布は終了しましたが、<a href="https://docs.google.com/forms/d/e/1FAIpQLSdT4tgHDGcjIiHCKUYXfuGQ_Y4KthAw94_NQoHvB9N-PBrh1A/viewform" target="_blank" rel="noopener">お問い合わせ</a>いただければご購入いただけます</p>
+
+            <!-- 試聴ボタンは上の「楽曲一覧」にまとめています。
+                 ここに再生ボタンを足すと同じ曲が2回登録され、「次の曲」が重複するのでやめてください。 -->
+            <p class="album-note">▶ 試聴は上の<a href="#tracks">楽曲一覧</a>からどうぞ</p>
+            <ol class="songs">
+              <li><span class="song-no">1</span><span class="song-name">#001</span><span class="song-by">atrium</span></li>
+              <li><span class="song-no">2</span><span class="song-name">脳死</span><span class="song-by">脳死</span></li>
+              <li><span class="song-no">3</span><span class="song-name">美祖</span><span class="song-by">けんP</span></li>
+              <li><span class="song-no">4</span><span class="song-name">404</span><span class="song-by">K.Kentaro</span></li>
+              <li><span class="song-no">5</span><span class="song-name">七転百起!!</span><span class="song-by">けんP（feat. 月音）</span></li>
+              <li><span class="song-no">6</span><span class="song-name">残影</span><span class="song-by">けんP（feat. 月音）</span></li>
+              <li><span class="song-no">7</span><span class="song-name">天ノ弱 弦楽四重奏アレンジ</span><span class="song-by">164／arranged by K.Kentaro</span></li>
+              <li><span class="song-no">8</span><span class="song-name">Sort of</span><span class="song-by">岡晃生</span></li>
+              <li><span class="song-no">9</span><span class="song-name">神楽ノ華</span><span class="song-by">octet</span></li>
+              <li><span class="song-no">10</span><span class="song-name">戦闘！試作一号</span><span class="song-by">小埜凌太郎</span></li>
+              <li><span class="song-no">11</span><span class="song-name">DESTRUCTION</span><span class="song-by">HAKU</span></li>
+            </ol>
+          </div>
+        </article>
+
       </div>
-      <p class="coming">
-        <strong>アルバム情報を準備中です</strong>
-        これまでに制作したアルバムを、ジャケットと収録曲つきで順次掲載していきます。
-      </p>
-      <!--【ここまで】-->
       <!-- ▲▲▲ アルバムの編集はここまで ▲▲▲ -->
     </div>
   </section>
@@ -199,7 +315,7 @@
     </div>
     <ul class="footer-links">
       <li><a href="index.html">ホーム</a></li>
-      <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdT4tgHDGcjIiHCKUYXfuGQ_Y4KthAw94_NQoHvB9N-PBrh1A/viewform" target="_blank" rel="noopener">見学・入会・質問フォーム</a></li>
+      <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdT4tgHDGcjIiHCKUYXfuGQ_Y4KthAw94_NQoHvB9N-PBrh1A/viewform" target="_blank" rel="noopener">見学・入会・お問い合わせフォーム</a></li>
       <!-- Xのアカウントが決まったら、下の行の YOUR-ACCOUNT を書き換えてコメント記号を外す
       <li><a href="https://x.com/YOUR-ACCOUNT" target="_blank" rel="noopener">X（旧Twitter）</a></li>
       -->
